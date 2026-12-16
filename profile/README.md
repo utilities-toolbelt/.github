@@ -20,11 +20,9 @@ cargo install --git https://github.com/utilities-toolbelt/xfinity-cli --locked
 xfin --help
 ```
 
-On macOS, `make install` from a checkout, where a repository has it, also signs the program, so the keychain's permission for it survives an update.
-
-- **Sign-in:** you sign in as yourself, to your own account. Passwords, keys and sessions are kept in your operating system's keychain, or in a file encrypted under a key held there.
+- **Sign-in:** you sign in as yourself, to your own account. Passwords, keys and the tool's own copy of a session are kept in your operating system's keychain, or in a file encrypted under a key held there.
 - **Several logins:** a tool that keeps more than one login takes `--profile <name>` to say which.
-- **Scripts and agents:** `--json` prints machine-readable output.
+- **Scripts and agents:** `--json` prints machine-readable output; each README says which commands support it.
 
 ## Unofficial
 
